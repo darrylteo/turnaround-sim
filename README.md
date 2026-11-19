@@ -92,8 +92,6 @@ Then open http://localhost:8772. To run the evals:
 npm test
 ```
 
-`node scripts/hero.mjs` rebuilds the GIF above (it needs Chrome and ffmpeg).
-
 ## Licence
 
 [MIT](LICENSE) for the code and data. The models keep their own licences, listed above.
