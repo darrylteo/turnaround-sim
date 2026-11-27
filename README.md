@@ -67,6 +67,7 @@ Each was fitted to its real size, recoloured by role, and has its materials merg
 
 Other components:
 - **Aircraft:** the A320 from [Flightradar24's fr24-3d-models](https://github.com/Flightradar24/fr24-3d-models), derived from the [FlightGear A320 family](https://github.com/FGMEMBERS/A320-family). **GPLv2**, in an unbranded white finish and scaled to the manual's length. The file `models/a320.glb` keeps that licence.
+- **Selection ring:** `models/ring.glb` was made for this project and is MIT, like the code.
 - **Rendering:** [CesiumJS](https://cesium.com/platform/cesiumjs/) 1.144 (Apache 2.0), loaded from jsDelivr. It runs with no imagery, no terrain and no access token.
 - **Fonts:** Inter and JetBrains Mono (SIL Open Font License).
 
