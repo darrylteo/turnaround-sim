@@ -34,18 +34,8 @@ You can:
 ## Evals first
 
 The [evals](evals/README.md) were written and committed before the features they test, and run headless in CI on
-every push: 56 checks in 9 files, about 20 s, with no dependencies beyond Node.
-
-| Area | What is checked |
-|---|---|
-| Generator | Reproduces the A320 chart (44.2 min) and the 737-800 cross-check (37.5 min). Keeps every task's precedence over 200 seeds. Never refuels with passengers on board. Never parks a vehicle at the aircraft before chocks |
-| Replay | Every vehicle stays within 1 cm of its track. The same seed and the same inputs give an identical run |
-| Waiting, rerouting | Vehicles stop short of you and never drive through you. They detour round a blocked road, or wait when there is no detour |
-| Delay counter | Equals the time lost (±1 s) and never decreases. Critical-path delay moves off-block; delay inside slack doesn't |
-| Handling | Speed, acceleration, braking and turn radius are capped. You can't drive into the aircraft or another vehicle. Physics doesn't depend on frame rate |
-| Walking | Walk and run speeds. A jump peaks at v²/2g and lands after 2v/g. No double jump. No walking through the aircraft |
-| Mark mode | Fixed verdicts, stable sorted export, JSON round trip |
-| Loop | Two turns with an empty stand between them, then a clean restart |
+every push: 56 checks in 9 files, about 20 s, with no dependencies beyond Node. [evals/README.md](evals/README.md)
+lists what each file checks.
 
 ## Sources
 
